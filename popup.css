@@ -204,8 +204,240 @@ button:active {
   line-height: 1.4;
 }
 
+.switchline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 10px;
+  margin-top: 10px;
+  border-top: 1px solid #262626;
+}
+
+.switchline > span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.switchline strong {
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.switchline small {
+  color: #9a9a9a;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/* ---- Kanal listeleri ---- */
+
+.channels,
+.recent {
+  background: #171717;
+  border: 1px solid #262626;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
+
+.channel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.channel-actions button {
+  flex: 1 1 auto;
+  font-size: 11.5px;
+  padding: 6px 8px;
+  line-height: 1.3;
+}
+
+.channel-actions button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.channel-actions button:disabled:active {
+  transform: none;
+}
+
+.ghost.danger {
+  border-color: rgba(225, 29, 46, 0.55);
+  color: #ff8a95;
+}
+
+.ghost.danger:hover:not(:disabled) {
+  border-color: #e11d2e;
+  background: rgba(225, 29, 46, 0.12);
+}
+
+.chip-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 9px;
+}
+
+.channels .row .hint,
+.recent .row .hint {
+  margin: 0;
+  text-align: right;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chip-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #8f8f8f;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  min-height: 22px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+  background: #1d1d1d;
+  border: 1px solid #2b2b2b;
+  border-radius: 999px;
+  padding: 3px 4px 3px 9px;
+  font-size: 11px;
+  color: #e6e6e6;
+}
+
+.chip.white {
+  border-color: rgba(126, 226, 160, 0.35);
+}
+
+.chip.black {
+  border-color: rgba(225, 29, 46, 0.45);
+}
+
+.chip-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 180px;
+}
+
+.chip-x {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #8f8f8f;
+  font-size: 13px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chip-x:hover {
+  background: #2b2b2b;
+  color: #fff;
+}
+
+.chip-empty {
+  color: #6f6f6f;
+  font-size: 11px;
+  font-style: italic;
+}
+
+/* ---- Son atlananlar ---- */
+
+.recent-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 176px;
+  overflow-y: auto;
+}
+
+.recent-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #161616;
+  border: 1px solid #262626;
+  border-radius: 8px;
+  padding: 5px 7px;
+}
+
+.recent-item:hover {
+  border-color: #3a3a3a;
+  background: #1a1a1a;
+}
+
+.recent-open {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.recent-open:disabled {
+  cursor: default;
+}
+
+.recent-title {
+  font-size: 11.5px;
+  color: #e6e6e6;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.recent-reason {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #e11d2e;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.recent-empty {
+  color: #8f8f8f;
+  font-size: 11px;
+}
+
+.keywords {
+  margin-bottom: 12px;
+}
+
 .keywords .row,
-.diag .row {
+.diag .row,
+.channels .row,
+.recent .row {
   display: flex;
   align-items: center;
   justify-content: space-between;

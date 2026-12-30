@@ -1,6 +1,11 @@
 var AI_SLOP_SKIPPER_DEFAULTS = {
   enabled: true,
   deepCheck: true,
+  showWarning: true,
+  autoAdvance: false,
+  excludeKeywords: [],
+  whitelist: [],
+  blacklist: [],
   keywords: [
     "ai",
     "a.i.",
