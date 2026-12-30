@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span class="brand-mark">AI SLOP</span>
+      <h1>Skipper</h1>
+    </div>
+    <label class="switch" title="Eklentiyi aç/kapat">
+      <input type="checkbox" id="enabled" />
+      <span class="slider"></span>
+    </label>
+  </header>
+
+  <p class="lead">YouTube Shorts'ta AI üretimi videoları algılar, kırmızı uyarı gösterip sonraki videoya atlar.</p>
+
+  <section class="stats">
+    <div>
+      <span id="count">0</span>
+      <small>atlanan video</small>
+    </div>
+    <button id="reset" class="ghost" type="button">Sıfırla</button>
+  </section>
+
+  <section class="options">
+    <label class="checkline">
+      <input type="checkbox" id="deepCheck" />
+      <span>
+        <strong>Sayfa verisi kontrolü</strong>
+        <small>Görünür etiketi olmayan AI videolarını YouTube'un açıklama verisinden yakalar. Deneysel; her Short için ek istek yapar.</small>
+      </span>
+    </label>
+  </section>
+
+  <section class="keywords">
+    <div class="row">
+      <label for="keywords">Algılama kelimeleri</label>
+      <span class="hint">Her satıra bir kelime</span>
+    </div>
+    <textarea id="keywords" spellcheck="false" rows="5" placeholder="ai slop&#10;sora&#10;yapay zeka"></textarea>
+    <p class="hint">
+      Tam kelime eşleşir: <code>ai</code> "AI video" ile eşleşir, "openai" ile eşleşmez.
+      Başlık, açıklama, kanal adı ve etiketlerde aranır.
+    </p>
+  </section>
+
+  <section class="diag">
+    <div class="row">
+      <span class="diag-title">Tanılama</span>
+      <button id="rescan" class="ghost" type="button">Yeniden tara</button>
+    </div>
+    <div id="diag-body" class="diag-body">
+      <span class="diag-muted">Durum okunuyor…</span>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span id="status" class="status"></span>
+    <button id="save" class="primary" type="button">Kaydet</button>
+  </footer>
+
+  <script src="defaults.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
